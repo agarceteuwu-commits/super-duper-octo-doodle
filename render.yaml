@@ -1,0 +1,10 @@
+# Blueprint for https://render.com — connect your GitHub repo, then "New Blueprint"
+# Add secrets in the dashboard: GOOGLE_API_KEY (or GEMINI_API_KEY), optional GEMINI_MODEL
+services:
+  - type: web
+    name: my-ai-chat
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
